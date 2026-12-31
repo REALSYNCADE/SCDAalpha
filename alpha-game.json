@@ -1,22 +1,22 @@
 {
   "name": "SCDA Alpha",
   "game": "alpha",
-  "version": "1.3.7",
-  "url": "https://github.com/REALSYNCADE/SCDAalpha/releases/download/alpha-1.3.7/scda-alpha-1.3.7.zip",
-  "image": "scda-alpha-1.3.7.zip",
-  "size": 2030662222,
-  "sha256": "307a77389724e2cd2c10191e287909cc60dc054e698e2bc3c8fd387cbf7081ae",
+  "version": "1.3.8",
+  "url": "https://github.com/REALSYNCADE/SCDAalpha/releases/download/alpha-1.3.8/scda-alpha-1.3.8.zip",
+  "image": "scda-alpha-1.3.8.zip",
+  "size": 2030647865,
+  "sha256": "63d69fb3e2ca67c8d7037eac8c58e22dceb34a9c9734a68abdf6ccb20f88bd4f",
   "files": 1041,
-  "unpacked": 4910873314,
-  "exe_sha256": "aa69698264fad93447ca23979ae6143bf8f82f7657308a2a738015a529bce353",
+  "unpacked": 4910866494,
+  "exe_sha256": "6c05f18a3b802d5ca83d28aa7fbade91df0a7d1e10ff5392443473f2efee8fe4",
   "markers": [
     "System/SCDA_Online.exe",
     "Packages/MapPaths.ini",
     "System/SCDA_Alpha.txt"
   ],
   "notes": "Splinter Cell: Double Agent -- SCDA Alpha: Experimental x95 with every SCDA plugin built into the game's own exe (no plugin files), the dedicated server and Server Browser, the x96 fixes and controller X / Y sensitivity. A separate game in its own folder; the launcher never patches it.",
-  "files_manifest": "scda-alpha-1.3.7.files.json",
-  "files_manifest_url": "https://github.com/REALSYNCADE/SCDAalpha/releases/download/alpha-1.3.7/scda-alpha-1.3.7.files.json",
-  "files_manifest_sha256": "6fa97afbcef6e013f00e0d566bb0aa35d8ad1f81cfcb5a3e40f498dad6e207b1",
+  "files_manifest": "scda-alpha-1.3.8.files.json",
+  "files_manifest_url": "https://github.com/REALSYNCADE/SCDAalpha/releases/download/alpha-1.3.8/scda-alpha-1.3.8.files.json",
+  "files_manifest_sha256": "7f1b20f2095a9e11cee4d9ccff5f77932c0c0f8ede8d16e9b697619c0067d124",
   "files_manifest_size": 215489
 }
